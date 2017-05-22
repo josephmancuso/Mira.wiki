@@ -1,12 +1,5 @@
 PHP Models is a project to create an Active Record type ORM system.
 
-## Installation
-Download the models folder and insert it into your project.
-
-Include the models.php file in the file you want to retrieve your models.
-
-Put your username and password in the top of the models.php file.
-
 ## Usage
 
 Open models.php and put your tables inside the models php file.
