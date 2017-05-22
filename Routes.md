@@ -45,12 +45,15 @@ Route::get("baseball/player/{id}/", function($id){
 ```
 
 You can also use the `$` sign at the end of the url
-
+```php
 // matches: website.com/baseball/player/
 // does not match: website.com/baseball/player/123
-`Route::get("baseball/player/$" ...);`
+Route::get("baseball/player/$" ...);
+```
 
+```php
 // matches: website.com/baseball/player/123
 // does not match: website.com/baseball/player/
-`Route::get("baseball/player/{id}" ...);`
+Route::get("baseball/player/{id}" ...);
+```
 
