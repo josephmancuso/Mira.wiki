@@ -2,6 +2,10 @@ PHP Models is a project to create an Active Record type ORM system.
 
 ## Usage
 
+### Registering Tables
+
+To make a table accessible in your code, as well as in your admin panel, go to the `models/models.php` file and insert your tables using the syntax below.
+
 Open models.php and put your tables inside the models php file.
 ### Existing Tables
 ```php
