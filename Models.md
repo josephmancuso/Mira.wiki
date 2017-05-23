@@ -11,6 +11,27 @@ Open models.php and put your tables inside the models php file.
 class table_name extends Model{}
 ```
 
+You may specify the database in 1 of 2 ways.
+
+Inside the class:
+
+```php
+// models.php
+
+class table_name extends Model{
+    protected $db = "database_name";
+}
+```
+
+or during instantiation:
+
+```php
+// routes.php
+
+$model = new model("database_name");
+```
+
+
 ### Maintaining Tables
 ```php
 // this syntax is used for maintaining tables
