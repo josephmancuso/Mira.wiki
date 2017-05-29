@@ -23,8 +23,16 @@ return [
 
 Apps can be installed from GitHub. Find the app you want on GitHub and then in the command line do:
 
-'''shell
+```shell
     $ php cli.php --install githubaccount/reponame
-'''
+```
+
+To try this out for a real app, do: 
+
+```shell
+    $ php cli.php --install taloncode/mustache
+```
+
+this will install an pre made app into your `app` directory
 
 
