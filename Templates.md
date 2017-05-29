@@ -32,6 +32,8 @@ Inside any template, there are a few helper functions to assist you in creating 
 
 To serve a static file like a CSS or JS file, use `loadStatic("appname")`
 
+`loadStatic()` returns a directory of the appname specified. 
+
 ### Example:
 
 Inside any of your app templates:
