@@ -23,6 +23,8 @@ return [
 
 Apps can be installed from GitHub. Find the app you want on GitHub and then in the command line do:
 
+In the root directory, (the directory that contains the `cli.php` file)
+
 ```shell
     $ php cli.php --install githubaccount/reponame
 ```
