@@ -37,7 +37,7 @@ To serve a static file like a CSS or JS file, use `loadStatic("appname")`
 Inside any of your app templates:
 
 ```html
-<link rel="stylesheet" href="<?=loadStatic("appname")?>/css/stylesheet.css">
+<link rel="stylesheet" href="<?=loadStatic('appname')?>/css/stylesheet.css">
 
-<img src="<?=loadStatic("appname")?>/images/image1.png">
+<img src="<?=loadStatic('appname')?>/images/image1.png">
 ```
