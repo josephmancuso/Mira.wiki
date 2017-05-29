@@ -19,5 +19,12 @@ return [
 ];
 ```
 
+### Installing Apps
+
+Apps can be installed from GitHub. Find the app you want on GitHub and then in the command line do:
+
+'''shell
+    $ php cli.php --install githubaccount/reponame
+'''
 
 
