@@ -37,4 +37,25 @@ To try this out for a real app, do:
 
 this will install an pre made app into your `app` directory
 
+### Linking the Router
 
+Each app can have its own router added to the main `application/Routes/routes.php` file. 
+
+Open up your main `config/config.php` file and add a `templates` array to the file like so:
+
+```php
+return [
+    'database' => [
+        'username' => 'user',
+        'password' => 'password',
+    ],
+    'templates' => [
+        'dollarscore',
+        'mustache',
+    ],
+    'header' => 'dollarscore.base',
+    'footer' => 'dollarscore.footer',
+];
+```
+
+This will add the apps routers in order they are in the templates array
