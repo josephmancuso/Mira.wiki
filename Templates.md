@@ -25,3 +25,19 @@ foreach ($_['players'] as $player) {
     echo $player['id'];
 }
 ```
+
+### Serving static files
+
+Inside any template, there are a few helper functions to assist you in creating your app.
+
+To serve a static file like a CSS or JS file, use `loadStatic("appname")`
+
+### Example:
+
+Inside any of your app templates:
+
+```html
+<link rel="stylesheet" href="<?=loadStatic("appname")?>/css/stylesheet.css">
+
+<img src="<?=loadStatic("appname")?>/images/image1.png">
+```
