@@ -72,8 +72,8 @@ Inside your working files:
 ```php
 $table = new table_name("database_name");
 
-$table->setFirstname("value");
-$table->setLastname("value");
+$table->set_Firstname("value");
+$table->set_Lastname("value");
 $table->save();
 ```
 
