@@ -115,3 +115,16 @@ $table->confirm(); // safety feature
 $table->deleteAll(" firstname = 'mike' "); // where clause, deletes all record
 $table->confirmAll(); // safety feature
 ```
+
+## Foreign Keys
+
+You can now access foreign keys through the ORM.
+
+if you have a table called `leagues` which has a foreign key called `hosts` which links to `users`
+
+```php
+$model = new leagues();
+$model->hosts()->filter(" id = '1' ")
+```
+
+This is an example where hosts is a foreign key to the users table
