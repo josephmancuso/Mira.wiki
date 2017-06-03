@@ -65,6 +65,10 @@ Adding new variables will create new columns.
 
 **NOTE: Currently there is not a way to delete columns by simply deleting variables, _yet_. That will be to come in future versions. Also that the only supported datatypes are int and varchar**
 
+**NOTE: only changing the column name will initiate the alter query. In order to change the type, you must change the name as well. This will be patched in later versions**
+
+
+
 ## CRUD
 Inside your working files:
 
