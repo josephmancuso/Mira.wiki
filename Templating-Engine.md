@@ -1,0 +1,29 @@
+Currently this framework supports several quick custom templating tags.
+
+First create a file that ends with .engine.php
+
+so: index.**engine.php**
+
+```php
+@if $variable @start
+    {{ $variable }}
+@elseif $anotherVariable @start
+    {{ $variable }}
+@else
+    {{ $variable }}
+@endif
+```
+
+an example of a foreach loop would be:
+
+```php
+@foreach $array as $variable @start
+    {{ $variable }}
+@endforeach
+```
+
+## More information
+
+Only files ending in .engine.php will be converted into working code.
+
+The framework will first look if a file named index.engine.php exists, then index.php after.
