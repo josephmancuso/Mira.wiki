@@ -107,6 +107,8 @@ $table = new table_name("database_name");
 
 $table->update_Firstname("john");
 $table->update(" firstname = 'mike' "); // a where clause
+
+$table->save();
 ```
 
 ### Delete
