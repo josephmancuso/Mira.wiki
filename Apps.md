@@ -62,7 +62,7 @@ This will add the apps routers in order they are in the templates array
 
 ### App Dependencies
 
-Apps can have dependencies on other apps. if you are building a multi-app package, you can add app dependencies to your main app like so:
+Apps can have dependencies on other apps. This will install other apps at the same time your's is downloaded. If you are building a multi-app package, you can add app dependencies to your main app like so:
 
 ```php
 return [
