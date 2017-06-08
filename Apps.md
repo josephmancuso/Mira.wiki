@@ -59,3 +59,27 @@ return [
 ```
 
 This will add the apps routers in order they are in the templates array
+
+### App Dependencies
+
+Apps can have dependencies on other apps. if you are building a multi-app package, you can add app dependencies to your main app like so:
+
+```php
+return [
+    'database' => [
+        'username' => 'user',
+        'password' => 'password',
+    ],
+    'templates' => [
+        'dollarscore',
+        'mustache',
+    ],
+    'dependencies' => [
+        'apps' => [
+             'taloncode/mustache'
+         ]
+    ],
+    'header' => 'dollarscore.base',
+    'footer' => 'dollarscore.footer',
+];
+```
