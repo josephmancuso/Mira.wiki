@@ -83,3 +83,32 @@ return [
     'footer' => 'dollarscore.footer',
 ];
 ```
+
+## Middleware 
+
+Middleware is also an option and can be added to your apps. Middleware is run in the order it is listed in the main `config.php` file and is run on every page request.
+
+```php
+return [
+    'database' => [
+        'username' => 'user',
+        'password' => 'password',
+    ],
+    'templates' => [
+        'dollarscore',
+        'mustache',
+    ],
+    'dependencies' => [
+        'apps' => [
+             'taloncode/mustache'
+         ]
+    ],
+    'middleware' => [
+        'app',
+        'anotherapp',
+    ],
+    'header' => 'dollarscore.base',
+    'footer' => 'dollarscore.footer',
+];
+```
+
