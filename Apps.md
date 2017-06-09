@@ -86,7 +86,7 @@ return [
 
 ## Middleware 
 
-Middleware is also an option and can be added to your apps. Middleware is run in the order it is listed in the main `config.php` file and is run on every page request.
+Middleware is also an option and can be added to your apps inside a `middleware/middleware.php` file inside the app. Middleware is run in the order it is listed in the main `config.php` file and is run on every page request.
 
 ```php
 return [
