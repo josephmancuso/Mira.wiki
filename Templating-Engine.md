@@ -14,7 +14,7 @@ so: index.**engine.php**
 @endif
 ```
 
-if the equivalent to:
+is the equivalent to:
 
 ```php
 <?php if ($variable) : ?>
