@@ -14,6 +14,18 @@ so: index.**engine.php**
 @endif
 ```
 
+if the equivalent to:
+
+```php
+<?php ($variable) ?>
+    <?=$variable?>
+<?php elseif ($anotherVariable) : ?>
+    <?=$variable?>
+<?php else : ?>
+    <?=$variable?>
+<?php endif; ?>
+```
+
 an example of a foreach loop would be:
 
 ```php
