@@ -17,7 +17,7 @@ so: index.**engine.php**
 if the equivalent to:
 
 ```php
-<?php ($variable) ?>
+<?php if ($variable) : ?>
     <?=$variable?>
 <?php elseif ($anotherVariable) : ?>
     <?=$variable?>
