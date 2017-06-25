@@ -1,4 +1,4 @@
-Apps are designed to be complete containers. In other words, they are being designed to be drag and dropped into a project and work without problem.
+Apps are designed to be complete containers. In other words, they are being designed to be drag and dropped into a project and work in any project with no internal configurations, and very little external configuration.
 
 ### Creating an app
 
