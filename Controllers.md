@@ -37,4 +37,4 @@ controller::name(function(){
 });
 ``` 
 
-Controllers in Mira just abstracts some of the logic for `Routes` class
+Controllers in Mira just abstracts some of the logic for `Routes` class. Controllers just take multiple routers and match like normal Routes
