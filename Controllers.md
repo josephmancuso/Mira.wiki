@@ -9,6 +9,7 @@ In Mira, controllers aren't conventional classes, but they are closures that com
 This is an example of a controller in Mira:
 
 ```php
+// the method for controller:: can be any name you want, it is more of a category name
 controller::name(function(){
 
     // controller level variables
@@ -35,3 +36,5 @@ controller::name(function(){
 
 });
 ``` 
+
+Controllers in Mira just abstracts some of the logic for `Routes` class
