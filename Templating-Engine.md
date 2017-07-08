@@ -5,9 +5,9 @@ First create a file that ends with .engine.php
 so: index.**engine.php**
 
 ```php
-@if $variable @start
+@if ($variable)
     {{ $variable }}
-@elseif $anotherVariable @start
+@elseif ($anotherVariable)
     {{ $variable }}
 @else
     {{ $variable }}
@@ -32,17 +32,29 @@ The currently supported template syntax are:
 
 `@elseif`
 
-`@foreach`
-
-`@for`
-
-`@while`
+`@else`
 
 `@endif`
 
+```php
+@if ($variable)
+    {{ $variable }}
+@elseif ($anotherVariable)
+    {{ $variable }}
+@else
+    {{ $variable }}
+@endif
+```
+
+`@foreach`
+
 `@endforeach`
 
+`@for`
+
 `@endfor`
+
+`@while`
 
 `@endwhile`
 
@@ -50,13 +62,35 @@ The currently supported template syntax are:
 
 `@endcomment`
 
+```php
+@comment
+
+anything inside here
+
+@endcomment
+```
+
 `@unless`
 
 `@endunless`
 
+```php
+@unless($loggedin)
+<div> Not Logged In </div>
+@endunless
+```
+
 `@use`
 
+```php
+@use Mira\Form
+```
+
 `@extends`
+
+```php
+@extends("admin.base")
+```
 
 
 ## More information
