@@ -62,6 +62,12 @@ The currently supported template syntax are:
 
 `@endfor`
 
+```php
+@for ($i = 0; $i < 10; $i++)
+    {{ $i }}
+@endfor
+```
+
 `@while`
 
 `@endwhile`
