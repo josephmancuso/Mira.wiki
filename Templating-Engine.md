@@ -26,13 +26,38 @@ is the equivalent to:
 <?php endif; ?>
 ```
 
-an example of a foreach loop would be:
+The currently supported template syntax are:
 
-```php
-@foreach $array as $variable @start
-    {{ $variable }}
-@endforeach
-```
+`@if`
+
+`@elseif`
+
+`@foreach`
+
+`@for`
+
+`@while`
+
+`@endif`
+
+`@endforeach`
+
+`@endfor`
+
+`@endwhile`
+
+`@comment`
+
+`@endcomment`
+
+`@unless`
+
+`@endunless`
+
+`@use`
+
+`@extends`
+
 
 ## More information
 
