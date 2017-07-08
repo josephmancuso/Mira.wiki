@@ -50,6 +50,14 @@ The currently supported template syntax are:
 
 `@endforeach`
 
+```php
+@foreach ($users as $user)
+
+{{ $user }}
+
+@endforeach
+```
+
 `@for`
 
 `@endfor`
