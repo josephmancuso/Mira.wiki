@@ -51,7 +51,7 @@ class table_name extends Model{
         $this->column('firstname')->varchar()->length(250);
         $this->column('lastname')->varchar()->length(200);
         $this->column('foreign_key')->foreignKey('tableName.id')
-            ->onDelete('Set Null')->onUpdate('Cascade');
+             ->onDelete('Set Null')->onUpdate('Cascade');
     }
 ```
 When a model has a create function, it will be called when the model is instantiated.
