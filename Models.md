@@ -1,12 +1,11 @@
-PHP Models is a project to create an Active Record type ORM system.
+This capability is inside the `miraframework\models` composer package found here: https://github.com/MiraFramework/models
 
 ## Usage
 
 ### Registering Tables
 
-To make a table accessible in your code, as well as in your admin panel, go to the `models/models.php` file and insert your tables using the syntax below.
+To make a table accessible in your code go to your apps model.php file inside `app_name/models/models.php` file and insert your tables using the syntax below.
 
-Open models.php and put your tables inside the models php file.
 ### Existing Tables
 ```php
 // models.php
@@ -23,7 +22,7 @@ Inside the class:
 // models.php
 
 class table_name extends Model{
-    protected $db = "database_name";
+    public $db = "database_name";
 }
 ```
 
@@ -45,29 +44,35 @@ class table_name extends Model{
     protected $id = "id";
     protected $firstname = "varchar";
     protected $lastname = "varchar";
-```
-When `$create = true` you may start adding variables by `protected $column_name = 'data_type'`
 
-When you add new variables, the table will be updated accordingly when the class is initialized.
+    public function create()
+    {
+        $this->column('id')->primaryKey();
+        $this->column('firstname')->varchar()->length(250);
+        $this->column('lastname')->varchar()->length(200);
+        $this->column('foreign_key')->foreignKey('tableName.id')
+            ->onDelete('Set Null')->onUpdate('Cascade');
+    }
+```
+When a model has a create function, it will be called when the model is instantiated.
 
 So doing:
 ```php
 class table_name1 extends Model{
     protected $create = true;
     
-    protected $id = "id";
-    protected $firstname = "varchar";
-    protected $phonenumber = "int"; // changed from lastname = 'varchar'
+    public function create()
+    {
+        $this->column('id')->primaryKey();
+        $this->column('firstname')->varchar()->length(250);
+        $this->column('lastnameOfUser')->varchar()->length(100); // changed name and length here
+        $this->column('foreign_key')->foreignKey('tableName.id')
+            ->onDelete('Set Null')->onUpdate('Cascade');
+    }
 ```
-Will rename the `lastname` column in the table to `phonenumber` and change the datatype from a `varchar` to an `int` 
+Will rename the `lastname` column to `lastnameOfUser` and change the length to 100.
 
-Adding new variables will create new columns.
-
-**NOTE: Currently there is not a way to delete columns by simply deleting variables, _yet_. That will be to come in future versions. Also that the only supported datatypes are int and varchar**
-
-**NOTE: only changing the column name will initiate the alter query. In order to change the type, you must change the name as well. This will be patched in later versions**
-
-
+**NOTE: Currently there is not a way to delete columns by simply deleting variables, _yet_. That will be to come in future versions. Also that the only supported datatypes are `int`, `varchar`, `primary keys` and `foreign keys`**
 
 ## CRUD
 Inside your working files:
@@ -89,7 +94,7 @@ $table = new table_name("database_name");
 // get all records
 $table->all();
 
-// get one record
+// get the first record
 $table->get();
 
 // get filtered records
